@@ -2,7 +2,7 @@
   <img src="public/icons/reacut.png" width="80" height="80" alt="ReaCut 图标" />
 </p>
 <h1 align="center">ReaCut · 映刻</h1>
-<p align="center"><strong>适用于 Mac 和 Windows 的开源视频剪辑软件。</strong><br />
+<p align="center"><strong>借助 REA 构建的开源 AI 视频剪辑器，可作为 CapCut 的替代选择。</strong><br />
 在本机剪视频、导出成片，也能在 Mac 上一边和 Codex 对话，一边剪片。</p>
 <p align="center">
   <strong>
@@ -12,6 +12,13 @@
   <a href="#下载安装">安装步骤</a> ·
   <a href="#在-chatgpt-中使用-reacut">ChatGPT / Codex 插件</a> ·
   <a href="README.md">English</a>
+</p>
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/source_license-MIT-45d6c0" alt="源码许可：MIT" /></a>
+  <img src="https://img.shields.io/badge/status-early_development-orange" alt="状态：早期开发" />
+  <img src="https://img.shields.io/badge/verified-Windows_x64_%2B_macOS_arm64-333333" alt="已验证平台：Windows x64 和 macOS arm64" /><br />
+  <a href="https://madewithrea.com/builds/reacut-open-source-video-editor-rebuilt-from-rea-assisted-jianying-cap"><img src="https://madewithrea.com/badges/featured.svg" alt="Featured on Made with REA" height="20" /></a>
+  <a href="https://github.com/reacher-z/Awesome-REA"><img src="https://raw.githubusercontent.com/reacher-z/Awesome-REA/main/assets/featured-by-awesome-rea-inline.svg" alt="Featured by Awesome REA" width="184" height="20" /></a>
 </p>
 
 ![ReaCut 桌面版的剪辑 Agent 与时间线上的可编辑英文字幕](docs/screenshots/agent-english-subtitles.png)

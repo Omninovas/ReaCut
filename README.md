@@ -2,7 +2,7 @@
   <img src="public/icons/reacut.png" width="80" height="80" alt="ReaCut icon" />
 </p>
 <h1 align="center">ReaCut</h1>
-<p align="center"><strong>An open-source video editor for Mac and Windows.</strong><br />
+<p align="center"><strong>Open-source AI video editor, a CapCut alternative, built with REA</strong><br />
 Cut videos on your computer, or edit alongside a Codex chat on your Mac.</p>
 <p align="center">
   <strong>
@@ -12,6 +12,13 @@ Cut videos on your computer, or edit alongside a Codex chat on your Mac.</p>
   <a href="#download-and-install">Installation</a> ·
   <a href="#use-reacut-in-chatgpt">ChatGPT / Codex plugin</a> ·
   <a href="README.zh-CN.md">简体中文</a>
+</p>
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/source_license-MIT-45d6c0" alt="Source license: MIT" /></a>
+  <img src="https://img.shields.io/badge/status-early_development-orange" alt="Status: early development" />
+  <img src="https://img.shields.io/badge/verified-Windows_x64_%2B_macOS_arm64-333333" alt="Verified platforms: Windows x64 and macOS arm64" /><br />
+  <a href="https://madewithrea.com/builds/reacut-open-source-video-editor-rebuilt-from-rea-assisted-jianying-cap"><img src="https://madewithrea.com/badges/featured.svg" alt="Featured on Made with REA" height="20" /></a>
+  <a href="https://github.com/reacher-z/Awesome-REA"><img src="https://raw.githubusercontent.com/reacher-z/Awesome-REA/main/assets/featured-by-awesome-rea-inline.svg" alt="Featured by Awesome REA" width="184" height="20" /></a>
 </p>
 
 ![ReaCut's editing Agent alongside a timeline with editable English subtitles](docs/screenshots/agent-english-subtitles.png)
