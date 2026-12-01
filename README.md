@@ -25,10 +25,20 @@ Cut videos on your computer, or edit alongside a Codex chat on your Mac.</p>
 
 ## What you can do
 
-- **Cut, mix, and export offline.** Arrange video, photos, and music on a multitrack timeline, add transitions, and export to MP4 or MOV. Manual editing and export work without an account.
-- **Edit subtitles on the timeline.** Import an SRT file and fine-tune the words and timing. On an Apple silicon Mac, you can also turn speech into subtitles locally. [Automatic subtitle setup](docs/LOCAL_SPEECH.md)
-- **Describe an edit in plain language.** Connect Codex in the Mac editor to trim a clip or translate subtitles. Preview changes before applying them and undo them in one step. [Editing assistant](docs/ASSISTANT.md)
-- **Make another video from the same template.** Start with a promo, a talking-head video, or a photo slideshow, then swap in your own footage and text.
+### CapCut-style editing that works offline
+
+Cut and layer clips on a multitrack timeline, add transitions and effects, animate with keyframes, create speed ramps, mix audio, and reuse templates. Export to MP4 or MOV on your computer.
+
+- **Speech to subtitles.** Download and set up a Whisper model on an Apple silicon Mac to turn speech into editable subtitles offline.
+- **Text to speech (TTS).** Create a voiceover track offline with built-in macOS voices or voices you download in System Settings. [Local speech setup](docs/LOCAL_SPEECH.md)
+
+### Edit by chatting with the AI Agent
+
+In the Mac app, choose **Sign in with ChatGPT** to connect Codex. Ask the Agent to trim or rearrange clips, add or translate subtitles, or add a selected music track and adjust its volume. Preview edits before applying them and undo a batch in one step. [Editing Agent guide](docs/ASSISTANT.md)
+
+A build from the current source also lets you ask for background music recommendations, preview tracks, and add your pick to the timeline. [Online music](docs/ONLINE_MUSIC.md)
+
+You can also edit from a local Codex chat in the ChatGPT desktop app, with ReaCut open in the right sidebar. [ChatGPT / Codex plugin](#use-reacut-in-chatgpt)
 
 ## Download and install
 
